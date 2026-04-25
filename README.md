@@ -1,16 +1,23 @@
-## Hi there 👋
+Here a# Hi 👋 I'm Lata
 
-<!--
-**Lata174/Lata174** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👩 About Me
+- 🎓 B.Tech student at Gautam Buddha University
+- 💻 Interested in Coding and Technology
+- 🎨 Blending creativity with technology
+- 🚀 Building impactful digital experiences
+- 🌱 Currently learning Java and exploring AI
 
-Here are some ideas to get you started:
+## Tech Stack
+C | Java | HTML | Git | GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Exploring
+- Web Development
+- AI & Tech Projects
+- Open Source
+
+## Connect With Me
+📍 Greater Noida
+💼 LinkedIn: (https://www.linkedin.com/in/lata-a2a5583a8)
+📧 Email: (lata10march@gmail.com)
+
+
